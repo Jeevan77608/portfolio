@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#050913">
+  <title>Jeevan M — QA Engineer &amp; Software Builder</title>
+  <meta name="description" content="Jeevan M, Senior QA Engineer in Bangalore. Explore my automation, API, mobile testing and development projects.">
+  <link rel="preload" href="wallpapers/luffy.jpg" as="image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="#home" aria-label="Jeevan M, home">JM<span>.</span></a>
+    <nav id="navigation" aria-label="Main">
+      <a href="#home">Home</a><a href="#projects">Projects</a><a href="#process">Process</a>
+      <a href="#skills">Skills</a><a href="#experience">Experience</a>
+    </nav>
+    <a class="contact-link" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><i></i><i></i></button>
+  </header>
+  <main>
+    <section class="scene hero" id="home" data-nav="home" data-title="Home" style="--color:#70dbff;--focus:46%;--art:73%">
+      <div class="screen"><video muted loop playsinline autoplay preload="auto" poster="wallpapers/luffy.jpg" src="loops/luffy.mp4" aria-hidden="true"></video></div>
+      <div class="copy">
+        <div class="identity"><img class="portrait" src="jeevan-hd.webp" alt="Jeevan M" width="76" height="76"><p class="label">Senior QA Engineer</p></div>
+        <h1>Jeevan M<span>.</span></h1>
+        <p class="lead">I test software and build the tools that keep it reliable.</p>
+        <p class="location"><i></i>Bangalore, India</p>
+        <div class="actions"><a class="cta" href="#projects">Explore projects <span>↓</span></a><a class="link resume" href="Jeevan_Res.pdf" download="Jeevan_Res.pdf">Download resume <span aria-hidden="true">&#10515;</span></a></div>
+      </div>
+      <a class="scroll" href="#projects"><i></i> Scroll to explore</a>
+    </section>
+
+    <section class="scene right" id="projects" data-nav="projects" data-title="SkillPassport" style="--color:#92ed8e;--focus:35%;--art:84%">
+      <div class="screen"><video muted loop playsinline preload="none" poster="wallpapers/zoro.jpg" data-src="loops/zoro.mp4" aria-hidden="true"></video></div>
+      <div class="copy">
+        <p class="label">Featured project</p>
+        <h2>SkillPassport<span>.</span></h2>
+        <p class="lead">I tested the learner journey from sign-up and email verification to login and subscription selection.</p>
+        <p>I automated regression scenarios with Playwright and Java, capturing screenshots and reports so the team could investigate failures.</p>
+        <ul class="tags"><li>Java 11</li><li>Playwright</li><li>Cucumber</li><li>TestNG</li></ul>
+        <a class="next" href="#testing">More QA projects <span>↓</span></a>
+      </div>
+    </section>
+
+    <section class="scene" id="testing" data-nav="projects" data-title="Mobile &amp; web QA" style="--color:#ffce75;--focus:36%;--art:66%">
+      <div class="screen"><video muted loop playsinline preload="none" poster="wallpapers/zenitsu.jpg" data-src="loops/zenitsu.mp4" aria-hidden="true"></video></div>
+      <div class="copy">
+        <p class="label">Selected projects</p>
+        <h2>Mobile &amp; web<span>.</span></h2>
+        <article><h3>Tonic</h3><p>I ran manual and automated checks across Android, iOS and web, covering compatibility, APIs and SQL with Appium, Selenium and Playwright.</p></article>
+        <article><h3>WorkPlaze HR System</h3><p>I designed tests and supported user acceptance testing for attendance, leave, reporting and role-based access. I tracked defects in Azure DevOps.</p></article>
+        <a class="next" href="#engineering">Engineering projects <span>↓</span></a>
+      </div>
+    </section>
+
+    <section class="scene" id="engineering" data-nav="projects" data-title="APIs &amp; development" style="--color:#c09bff;--focus:53%;--art:76%">
+      <div class="screen"><video muted loop playsinline preload="none" poster="wallpapers/gojo.jpg" data-src="loops/gojo.mp4" aria-hidden="true"></video></div>
+      <div class="copy">
+        <p class="label">Selected projects</p>
+        <h2>APIs &amp; apps<span>.</span></h2>
+        <article><h3>Synergy</h3><p>I built Java automation around the Page Object Model and verified REST responses against database records with Postman and SQL.</p></article>
+        <article><h3>Employee Directory</h3><p>I built a practice app with React, FastAPI and SQLite. It supports creating and editing records, debounced search and multi-select filters.</p></article>
+        <a class="next" href="#process">How I test releases <span>↓</span></a>
+      </div>
+    </section>
+
+    <section class="scene" id="process" data-nav="process" data-title="Release process" style="--color:#ff9863;--focus:58%;--art:82%">
+      <div class="screen"><video muted loop playsinline preload="none" poster="wallpapers/ace.jpg" data-src="loops/ace.mp4" aria-hidden="true"></video></div>
+      <div class="copy">
+        <p class="label">My process</p>
+        <h2>Release QA<span>.</span></h2>
+        <div class="checks">
+          <details name="qa" open><summary>Smoke tests</summary><p>I check sign-in and the main user journey first. A failure here can block the rest of the test run.</p></details>
+          <details name="qa"><summary>Regression</summary><p>I run scenarios across the affected features and review the reports and screenshots for unexpected changes.</p></details>
+          <details name="qa"><summary>Retesting</summary><p>I repeat the steps that exposed the bug, confirm the fix and check nearby workflows for side effects.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene right" id="skills" data-nav="skills" data-title="Skills" style="--color:#ff7973;--focus:30%;--art:88%">
+      <div class="screen"><video muted loop playsinline preload="none" poster="wallpapers/sukuna.jpg" data-src="loops/sukuna.mp4" aria-hidden="true"></video></div>
+      <div class="copy">
+        <p class="label">Skills</p>
+        <h2>My toolkit<span>.</span></h2>
+        <div class="switch" role="group" aria-label="Skill category">
+          <button aria-pressed="true" aria-controls="qa-tools">Testing</button>
+          <button aria-pressed="false" aria-controls="dev-tools">Development</button>
+        </div>
+        <ul class="tools" id="qa-tools"><li>Playwright</li><li>Selenium WebDriver</li><li>Appium</li><li>Cucumber BDD</li><li>TestNG</li><li>Postman</li><li>Swagger</li><li>Jenkins</li><li>GitHub Actions</li><li>Azure DevOps</li><li>Jira</li><li>Mobile testing</li></ul>
+        <ul class="tools" id="dev-tools" hidden><li>Java</li><li>React</li><li>JavaScript</li><li>Python</li><li>FastAPI</li><li>Spring Boot</li><li>Node.js</li><li>PostgreSQL</li><li>MySQL</li><li>Git</li><li>AWS Cloud Practitioner</li><li>RAG and agentic AI</li></ul>
+      </div>
+    </section>
+
+    <section class="scene" id="experience" data-nav="experience" data-title="Experience" style="--color:#ff8989;--focus:50%;--art:84%">
+      <div class="screen"><video muted loop playsinline preload="none" poster="wallpapers/l.jpg" data-src="loops/l.mp4" aria-hidden="true"></video></div>
+      <div class="copy">
+        <p class="label">Career &amp; education</p>
+        <h2>Experience<span>.</span></h2>
+        <div class="timeline">
+          <article><small>2026 · Rareminds · Bangalore</small><h3>Senior QA Engineer</h3><p>I lead functional and automated web testing and build a Playwright framework with Java 11, Maven and Cucumber BDD.</p></article>
+          <article><small>2024–26 · VRIZE Technologies · Bangalore</small><h3>QA Automation Engineer</h3><p>I automated enterprise web apps and tested APIs, SQL data, mobile compatibility and browser behaviour.</p></article>
+          <article><small>2024 · AJIET Mangalore · CGPA 8.1/10</small><h3>B.E. Computer Science</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" id="contact" data-nav="contact" data-title="Contact" style="--color:#ffbd82;--focus:50%;--art:76%">
+      <div class="screen"><video muted loop playsinline preload="none" poster="wallpapers/naruto.jpg" data-src="loops/naruto.mp4" aria-hidden="true"></video></div>
+      <div class="copy">
+        <p class="label">Contact</p>
+        <h2>Let’s talk<span>.</span></h2>
+        <p class="lead">Working on a release or building a test framework? I’d love to hear about it.</p>
+        <a class="email" href="mailto:jeevanchinnu11519@gmail.com">jeevanchinnu11519@gmail.com <span>↗</span></a>
+        <div class="actions"><a class="cta" href="https://linkedin.com/in/jeevanm55" target="_blank" rel="noopener">LinkedIn <span>↗</span></a><a class="link" href="#home">Back to top <span>↑</span></a></div>
+      </div>
+      <footer>© 2026 Jeevan M</footer>
+    </section>
+  </main>
+  <nav class="steps" aria-label="Section shortcuts"></nav>
+  <button id="motion" type="button" aria-label="Pause wallpapers" title="Pause wallpapers"><i></i></button>
+</body>
+</html>
+
