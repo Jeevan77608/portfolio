@@ -176,3 +176,7 @@ h1{width:fit-content;max-width:100%}
   .hero .resume{font-size:12px;gap:4px}
   .hero .actions span{font-size:17px}
 }
+/* Hide the hosting badge injected into public pages by Netlify. */
+#nl-badge-frame {
+  display: none !important;
+}
